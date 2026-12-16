@@ -173,10 +173,12 @@
 
   Promise.all([caricaDati(), getJSON('ranking-wpa-2025.json')]).then(function (res) {
     // se il pannello installato non manda ancora link 3-4, PB storici e note, li prende dalla copia di riserva
-    var vecchio = !res[0].riserva && res[0].dati.monitoraggio.length && res[0].dati.monitoraggio[0].pbStorico === undefined;
+    // pannello non aggiornato: mancano i campi nuovi o i MES, che si prendono dalla copia di riserva
+    var vecchio = !res[0].riserva && res[0].dati.monitoraggio.length && (res[0].dati.monitoraggio[0].pbStorico === undefined || (C.CONFIG.mostraMes && !res[0].dati.mes));
     return (vecchio ? getJSON('dati-riserva.json').catch(function () { return null; }) : Promise.resolve(null)).then(function (ris) { return res.concat([ris]); });
   }).then(function (res) {
     var dati = res[0].dati, rank = res[1];
+    if (!dati.mes && res[2] && res[2].mes) dati.mes = res[2].mes;
     righe = C.calcola(dati, rank, new Date(), res[2]);
     var perAtleta = {};
     righe.forEach(function (r) {
