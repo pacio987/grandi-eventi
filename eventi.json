@@ -9,18 +9,18 @@
       "finestra": "MES dal 01/01/2026 al 16/05/2027",
       "cartella": "tashkent27/",
       "stato": "in corso",
-      "nota": "Monitoraggio attivo, con il bollino LA28 sulle specialità del programma paralimpico."
+      "nota": "Monitoraggio attivo: MES27, posizione nella ranking mondiale e bollino LA28 sulle specialità del programma paralimpico."
     },
     {
       "id": "LA28",
       "nome": "Paralimpiadi",
       "luogo": "Los Angeles (Stati Uniti)",
-      "date": "2028",
+      "date": "agosto 2028",
       "anno": 2028,
       "finestra": "MES e ranking dal 01/10/2026 al 18/06/2028",
-      "cartella": "",
-      "stato": "in preparazione",
-      "nota": "La pagina si apre dopo i Mondiali di Tashkent."
+      "cartella": "la28/",
+      "stato": "in corso",
+      "nota": "Monitoraggio attivo: MES28 nella finestra di Los Angeles, con il MES della gara e la percentuale raggiunta."
     }
   ]
 }

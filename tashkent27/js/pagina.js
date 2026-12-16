@@ -72,7 +72,7 @@
 
   function rigaGara(r) {
     var b = '<span class="badge-cls">' + esc(etichettaClasse(r)) + '</span>';
-    if (r.la28) b += '<span class="badge-la28">LA28</span>';
+    if (r.la28 && C.CONFIG.badgeLA28 !== false) b += '<span class="badge-la28">LA28</span>';
     if (r.note.length || r.sbDaEccezione) {
       var t = r.note.slice(); if (r.sbDaEccezione) t.push('SB: ' + r.eccezione);
       b += '<span class="badge-warn" title="' + esc(t.join(' · ')) + '">⚠ nota</span>';
@@ -154,13 +154,13 @@
     var items = righe.filter(inTop8).sort(function (x, y) { return (y.rankSB.p - x.rankSB.p) || (y.rankSB.n - x.rankSB.n) || (x.rankSB.r - y.rankSB.r); });
     var el = document.getElementById('qualScroll');
     el.innerHTML = items.length ? items.map(function (r) {
-      return '<div class="qual-chip"><div class="who">' + esc(r.cognome) + ' ' + esc(r.nomeProprio) + '</div><div class="what">' + esc(r.specialita) + ' · ' + esc(etichettaClasse(r)) + (r.la28 ? ' <span class="badge-la28">LA28</span>' : '') + '</div>'
+      return '<div class="qual-chip"><div class="who">' + esc(r.cognome) + ' ' + esc(r.nomeProprio) + '</div><div class="what">' + esc(r.specialita) + ' · ' + esc(etichettaClasse(r)) + (r.la28 && C.CONFIG.badgeLA28 !== false ? ' <span class="badge-la28">LA28</span>' : '') + '</div>'
         + '<div class="mark">' + esc(r.sbCorrente.testo) + '</div><div class="rk">' + fmtRank(r.rankSB) + ' · ' + pct(r.rankSB.p) + '</div></div>';
     }).join('') : '<p style="font-size:13px;color:#7A6535;">Nessuna specialità in top 8 con il miglior risultato nella finestra di qualificazione.</p>';
   }
 
   function renderEventi(dati, rank, riserva) {
-    document.getElementById('eventiInfo').innerHTML = (dati.eventi || []).map(function (e) {
+    document.getElementById('eventiInfo').innerHTML = (dati.eventi || []).filter(function (e) { return C.CONFIG.evento !== 'LA28' || e.id === 'LA28'; }).map(function (e) {
       return '<span><b>' + esc(e.nome) + '</b>' + (e.date ? ' · ' + esc(e.date) : '') + (e.finestra ? ' · ' + esc(e.finestra) : '') + (e.criteri ? ' · <a href="' + esc(e.criteri) + '" target="_blank" rel="noopener">criteri</a>' : '') + '</span>';
     }).join('');
     var st = document.getElementById('stato');
