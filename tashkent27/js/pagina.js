@@ -23,6 +23,9 @@
     });
   }
 
+  // anno a cui si riferisce l'età: quello dell'evento (ultima stagione monitorata)
+  var CFG = window.CONFIG_MONITORAGGIO || {};
+  var ANNO_RIF = CFG.annoEvento || (CFG.stagioni && CFG.stagioni[CFG.stagioni.length - 1]) || 2027;
   function etichettaClasse(r) { return r.gruppo || r.classe || r.classeAtleta; }
   function eCorsa(r) { return C.eTempo(r.specialita); }
   function fmtRank(p) { return p && p.r != null ? p.r + '°/' + p.n : null; }
@@ -131,11 +134,11 @@
     var list = document.getElementById('athleteList');
     document.getElementById('emptyState').style.display = rows.length ? 'none' : 'block';
     list.innerHTML = rows.map(function (x) {
-      var a = x.a, eta = a.anno ? 2027 - a.anno : null;
+      var a = x.a, eta = a.anno ? ANNO_RIF - a.anno : null;
       var classi = [];
       x.evs.forEach(function (r) { var c = r.classe || a.classeAtleta; if (classi.indexOf(c) < 0) classi.push(c); });
       var h = '<div class="athlete"><div class="athlete-head"><div class="name">' + esc(a.cognome) + ' <span class="nome">' + esc(a.nomeProprio) + '</span></div>'
-        + '<span class="meta-chip">' + (a.sesso === 'F' ? 'Donne' : 'Uomini') + (a.anno ? ' · classe ' + a.anno + ' (' + eta + ' anni nel 2027)' : '') + '</span>';
+        + '<span class="meta-chip">' + (a.sesso === 'F' ? 'Donne' : 'Uomini') + (a.anno ? ' · classe ' + a.anno + ' (' + eta + ' anni nel ' + ANNO_RIF + ')' : '') + '</span>';
       classi.forEach(function (c) { h += '<span class="meta-chip">' + esc(c) + '</span>'; });
       if (a.giovanile) h += '<span class="meta-chip giov">giovanile</span>';
       return h + '</div>' + x.evs.map(rigaGara).join('') + '</div>';

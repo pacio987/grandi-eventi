@@ -172,7 +172,7 @@
       r.la28 = r.eventi.indexOf('LA28') >= 0;
       r.mes = trovaMes(r.sesso, r.specialita, r.classe + '/' + (r.classeAtleta || ''));
       if (r.mes && r.mes.n && r.sbCorrente) r.pctMes = eTempo(r.specialita) ? r.mes.n / r.sbCorrente.n * 100 : r.sbCorrente.n / r.mes.n * 100;
-      r.giovanile = r.anno ? 2027 - r.anno <= 22 : false;
+      r.giovanile = r.anno ? (CONFIG.annoEvento || CONFIG.stagioni[CONFIG.stagioni.length - 1]) - r.anno <= 22 : false;
       // controllo di plausibilità: una marca molto migliore del n. 1 mondiale va verificata
       r.daVerificare = [];
       var verificato = r.note.some(function (t) { return /verificat/i.test(t); });
