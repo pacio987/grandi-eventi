@@ -2,7 +2,9 @@
 // Dati: JSON dell'archivio unico (exec?p=dati&vista=monitoraggio) + liste WPA salvate (ranking-wpa-2025.json).
 (function (glob) {
   'use strict';
-  var STAGIONI = [2026, 2027, 2028];
+  // impostazioni della pagina (index.html): evento di riferimento, stagioni da mostrare
+  var CONFIG = (typeof window !== 'undefined' && window.CONFIG_MONITORAGGIO) || { evento: 'TAS27', stagioni: [2025, 2026, 2027] };
+  var STAGIONI = CONFIG.stagioni;
 
   function eTempo(spec) { return /\d\s*m$/.test(spec) || /km|maratona/i.test(spec); }
   function num(v) { if (v == null || v === '') return null; var n = parseFloat(String(v).replace(',', '.')); return isNaN(n) ? null : n; }
@@ -69,10 +71,10 @@
       var d = String(e.finestra || '').match(/(\d{2}\/\d{2}\/\d{4})\D+(\d{2}\/\d{2}\/\d{4})/);
       return { id: e.id, nome: e.nome, dal: d ? d[1] : '', al: d ? d[2] : '', da: d ? dataOrd(d[1]) : '', a: d ? dataOrd(d[2]) : '' };
     }).filter(function (f) { return f.da && f.a; });
-    // evento di riferimento della riga: il primo nell'ordine della scheda Eventi (per ora Tashkent; LA28 si aggiunge dopo i Mondiali)
+    // finestra dell'evento di riferimento della pagina (CONFIG.evento)
     function finestraDi(evRiga) {
-      var sue = finestre.filter(function (f) { return evRiga.indexOf(f.id) >= 0; });
-      return sue[0] || null;
+      if (evRiga.indexOf(CONFIG.evento) < 0) return null;
+      return finestre.filter(function (f) { return f.id === CONFIG.evento; })[0] || null;
     }
 
     // campi nuovi (link 3-4, PB storico, note) presi dalla copia di riserva se il server non li manda ancora
@@ -94,6 +96,19 @@
     }
     function meglio(a, b, spec) { if (!a) return false; if (!b) return true; return eTempo(spec) ? a.n < b.n : a.n > b.n; }
 
+    // MES dell'evento della pagina: [evento, sesso, specialità, gara, classi ammesse, MES]
+    var tabMes = (dati.mes || []).filter(function (m) { return m[0] === CONFIG.evento; }).map(function (m) {
+      return { sesso: m[1], spec: m[2], gara: m[3], classi: String(m[4]).split(/[,\s]+/).map(function (c) { return (c.match(/\d+/) || [''])[0]; }), testo: m[5], n: daTesto(m[5]) };
+    });
+    function trovaMes(sesso, spec, classi) {
+      var nn = String(classi || '').split(/[\/,\s]+/).map(function (c) { return (c.match(/\d+/) || [''])[0]; }).filter(Boolean);
+      for (var i = 0; i < nn.length; i++) {
+        var t = tabMes.filter(function (m) { return m.sesso === sesso && m.spec === spec && m.classi.indexOf(nn[i]) >= 0; })[0];
+        if (t) return t;
+      }
+      return null;
+    }
+
     var righe = {}, ordine = [];
     dati.monitoraggio.forEach(function (m0) {
       var x = extra[m0.id + '|' + m0.specialita + '|' + m0.evento] || {};
@@ -114,15 +129,16 @@
       (m.link || []).forEach(function (l) { if (l && r.link.indexOf(l) < 0) r.link.push(l); });
       if (m.note && r.note.indexOf(m.note) < 0) r.note.push(m.note);
       if (m.eccezioniSB) r.eccezione = m.eccezioniSB;
-      // risultati fuori archivio (colonna "Risultati fuori archivio"): "18.78 (2026)", più valori separati da " | "
+      // risultati fuori archivio (colonna "Risultati fuori archivio"): "17.32 Padova (2014)", più valori separati da " | "
       if (m.pbStorico && !r.fuori.length) String(m.pbStorico).split('|').forEach(function (t) {
         t = t.trim(); if (!t) return;
-        var y = t.match(/\((\d{4})\)/), n = daTesto(t);
-        if (n != null) r.fuori.push({ n: n, testo: t.replace(/\s*\(.*$/, ''), anno: y ? +y[1] : null, data: '', storico: true });
+        var y = t.match(/\((\d{4})\)/), marca = t.split(/\s+/)[0], n = daTesto(marca);
+        var luogo = t.slice(marca.length).replace(/\(.*$/, '').trim();
+        if (n != null) r.fuori.push({ n: n, testo: marca, luogo: luogo, anno: y ? +y[1] : null, data: '', storico: true });
       });
     });
 
-    return ordine.map(function (k) {
+    return ordine.filter(function (k) { return righe[k].eventi.indexOf(CONFIG.evento) >= 0; }).map(function (k) {
       var r = righe[k], lista = (perChiave[k] || []).concat(r.fuori);
       var parti = String(r.nome).split(' '), cognome = parti.filter(function (p) { return p === p.toUpperCase(); }).join(' ') || parti[0];
       r.cognomeMaiuscolo = cognome;
@@ -154,6 +170,8 @@
       r.rankSB = r.sbCorrente ? posizione(r.sbCorrente.n, r.specialita, codici, liste, cognome) : null;
       r.rankPB = r.pb ? posizione(r.pb.n, r.specialita, codici, liste, cognome) : null;
       r.la28 = r.eventi.indexOf('LA28') >= 0;
+      r.mes = trovaMes(r.sesso, r.specialita, r.classe + '/' + (r.classeAtleta || ''));
+      if (r.mes && r.mes.n && r.sbCorrente) r.pctMes = eTempo(r.specialita) ? r.mes.n / r.sbCorrente.n * 100 : r.sbCorrente.n / r.mes.n * 100;
       r.giovanile = r.anno ? 2027 - r.anno <= 22 : false;
       // controllo di plausibilità: una marca molto migliore del n. 1 mondiale va verificata
       r.daVerificare = [];
@@ -167,5 +185,5 @@
     });
   }
 
-  glob.CalcoloMonitoraggio = { calcola: calcola, eTempo: eTempo, testo: testo, daTesto: daTesto, posizione: posizione, codiceLista: codiceLista, STAGIONI: STAGIONI };
+  glob.CalcoloMonitoraggio = { calcola: calcola, eTempo: eTempo, testo: testo, daTesto: daTesto, posizione: posizione, codiceLista: codiceLista, STAGIONI: STAGIONI, CONFIG: CONFIG };
 })(typeof window !== 'undefined' ? window : global);

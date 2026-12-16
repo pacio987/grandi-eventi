@@ -31,6 +31,13 @@
     if (!r.mondo || r.mondo.primo == null || val == null || !val) return null;
     return eCorsa(r) ? r.mondo.primo / val * 100 : val / r.mondo.primo * 100;
   }
+  // riga "MES 11"60 · 98,3%" sotto il valore principale, se la pagina la chiede (CONFIG.mostraMes)
+  function conMes(r, html) {
+    if (!C.CONFIG.mostraMes) return html;
+    var t = r.mes ? '<div class="mesline">MES ' + esc(r.mes.testo) + (r.pctMes != null ? ' · <b' + (r.pctMes >= 100 ? ' class="ok"' : '') + '>' + r.pctMes.toFixed(1).replace('.', ',') + '%</b>' : '') + '</div>'
+      : '<div class="mesline">gara non in programma</div>';
+    return html.replace(/<\/div>$/, t + '</div>');
+  }
   function sigla(f) { var m = String(f.id).match(/(\d{2})$/); return 'MES' + (m ? m[1] : ''); }
   function nomeBreve(n) { return String(n || '').replace(/^(Mondiali( WPA)?|Paralimpiadi|Campionati)\s+/i, ''); }
   function annoBreve(y) { return y ? "('" + String(y).slice(2) + ')' : ''; }
@@ -45,7 +52,7 @@
     if (rt) out += '<span class="rk' + (top8 ? ' top8' : '') + '">' + rt + (pos.p != null ? ' · ' + pct(pos.p) : '') + '</span>';
     out += '</span>';
     if (pos && pos.r != null) out += '<div class="gauge' + (top8 ? ' top8' : '') + '"><div class="fill" style="width:' + Math.max(4, Math.round((pos.p || 0) * 100)) + '%"></div></div>';
-    if (ris.storico) out += '<div class="storico">Risultato fuori archivio' + (ris.anno ? ' (' + ris.anno + ')' : '') + '</div>';
+    if (ris.storico) out += '<div class="storico">' + esc(ris.luogo ? ris.luogo + ' ' : '') + (ris.anno ? '(' + ris.anno + ')' : '') + '</div>';
     else if (ris.data) out += '<div class="dove">' + esc(ris.data) + (ris.luogo ? ' · ' + esc(ris.luogo) : '') + (ris.vento ? ' · v. ' + esc(ris.vento) : '') + '</div>';
     if (r.la28 && (!pos || pos.r == null || pos.r > 5)) {
       var m = margine(r, ris.n);
@@ -80,7 +87,7 @@
     });
     links += '</div>';
     return '<div class="event-row"><div class="ev-name"><span class="gara">' + esc(r.specialita) + '</span><span class="badges">' + b + '</span></div>'
-      + blocco(r, sbRis, r.rankSB, sbTitolo) + blocco(r, r.pb, r.rankPB, 'PB') + stagioni(r) + links + '</div>';
+      + conMes(r, blocco(r, sbRis, r.rankSB, sbTitolo)) + blocco(r, r.pb, r.rankPB, 'PB') + stagioni(r) + links + '</div>';
   }
 
   function filtri() {
@@ -140,7 +147,9 @@
   function renderStatistiche() {
     var top = {};
     righe.forEach(function (r) { if (inTop8(r)) top[r.id] = true; });
-    var stats = [[atleti.length, 'Atleti monitorati'], [righe.length, 'Specialità seguite'], [righe.filter(function (r) { return r.la28; }).length, 'Specialità nel programma LA28'], [Object.keys(top).length, 'Atleti già in zona Top 8']];
+    var stats = [[atleti.length, 'Atleti monitorati'], [righe.length, 'Specialità seguite'],
+      C.CONFIG.mostraMes ? [righe.filter(function (r) { return r.pctMes >= 100; }).length, 'Specialità con MES già raggiunto'] : [righe.filter(function (r) { return r.la28; }).length, 'Specialità nel programma LA28'],
+      [Object.keys(top).length, 'Atleti già in zona Top 8']];
     document.getElementById('statStrip').innerHTML = stats.map(function (s) { return '<div class="stat"><div class="num">' + s[0] + '</div><div class="lbl">' + s[1] + '</div></div>'; }).join('');
     var items = righe.filter(inTop8).sort(function (x, y) { return (y.rankSB.p - x.rankSB.p) || (y.rankSB.n - x.rankSB.n) || (x.rankSB.r - y.rankSB.r); });
     var el = document.getElementById('qualScroll');

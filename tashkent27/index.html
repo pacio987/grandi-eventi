@@ -314,6 +314,8 @@
   .metric a.mk:hover{background:var(--azzurro-tint);}
   .metric .dove{font-size:10.5px;color:#8C99A4;}
   .metric .storico{font-size:10.5px;color:#8A6317;}
+  .mesline{font-family:var(--font-mono);font-size:11px;color:var(--slate);margin-top:2px;}
+  .mesline b{color:var(--ink);} .mesline b.ok{color:#8A6317;}
   .badge-chk{font-family:var(--font-mono);font-size:11px;color:#A73B2E;background:#F7E4E1;border:1px solid #E9C3BD;padding:1px 6px;border-radius:2px;cursor:help;}
   .stato{font-family:var(--font-mono);font-size:12px;color:#9FB4CC;margin:-14px 0 18px;}
   .stato.riserva{color:#F0C36A;}
@@ -383,11 +385,12 @@
       <span>MES27 = miglior risultato valido nella finestra di qualificazione per Tashkent (01/01/2026 – 16/05/2027) · Stagioni = miglior risultato di ogni anno · PB = record personale · pos./n. = posizione che il risultato avrebbe nella ranking mondiale 2025</span>
       <span>Margine risultato = risultato dell'atleta ÷ miglior marca mondiale in lista (o viceversa per le gare a tempo) × 100, metodo "Result Margin Allocation" dei criteri LA28; mostrato solo per le specialità LA28 dove l'atleta è fuori dalla top 5</span>
     </div>
-    <p>Monitoraggio interno, non ufficiale. PB e SB sono calcolati dai risultati validi dell'archivio unico (vento regolare, specialità all'aperto); i risultati comunicati ma non presenti nell'archivio sono indicati come «fuori archivio». La posizione si ottiene inserendo il risultato nella lista WPA 2025 della classe (o delle classi accorpate), togliendo la riga dell'atleta stesso: non è una posizione pubblicata ufficialmente. L'icona 🔗 apre la lista ufficiale.</p>
+    <p>Monitoraggio interno, non ufficiale. PB e SB sono calcolati dai risultati validi dell'archivio unico (vento regolare, specialità all'aperto); i risultati comunicati ma non presenti nell'archivio mostrano solo luogo e anno, tra parentesi, invece di data e luogo della gara. La posizione si ottiene inserendo il risultato nella lista WPA 2025 della classe (o delle classi accorpate), togliendo la riga dell'atleta stesso: non è una posizione pubblicata ufficialmente. L'icona 🔗 apre la lista ufficiale.</p>
     <p id="fonti"></p>
   </div>
 </footer>
 
+<script>window.CONFIG_MONITORAGGIO = { evento: 'TAS27', stagioni: [2025, 2026, 2027], mostraMes: false };</script>
 <script src="js/calcolo.js"></script>
 <script src="js/pagina.js"></script>
 </body>
