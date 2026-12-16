@@ -89,6 +89,7 @@
         + (link ? '<span class="vai">Apri il monitoraggio →</span></a>' : '</div>');
       gruppi[t[0]].push(html);
     });
+    gruppi.storico.reverse(); // nello storico il più recente in alto
     ['attivi', 'prossimi', 'storico'].forEach(function (k) {
       document.getElementById(k).innerHTML = gruppi[k].join('') || '<p class="vuoto">' + (k === 'storico' ? 'Nessun evento concluso per ora.' : 'Nessuno.') + '</p>';
     });
