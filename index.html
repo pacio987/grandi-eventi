@@ -76,7 +76,7 @@
   var tipi = { 'in corso': ['attivi', 'attivo', 'Monitoraggio in corso'], 'in preparazione': ['prossimi', 'prep', 'In preparazione'], 'concluso': ['storico', 'chiuso', 'Concluso'] };
   fetch('eventi.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
     var gruppi = { attivi: [], prossimi: [], storico: [] };
-    d.eventi.slice().sort(function (a, b) { return b.anno - a.anno; }).forEach(function (e) {
+    d.eventi.map(function (e, i) { e._i = i; return e; }).sort(function (a, b) { return (a.anno - b.anno) || (a._i - b._i); }).forEach(function (e) {
       var t = tipi[e.stato] || tipi['in preparazione'];
       var link = !!e.cartella;
       var html = (link ? '<a class="card ' + t[1] + '" href="' + esc(e.cartella) + '">' : '<div class="card ' + t[1] + '">')
