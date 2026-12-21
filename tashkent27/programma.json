@@ -1,0 +1,3849 @@
+{
+ "versione": "Programma provvisorio WPA del 17/12/2026",
+ "eventi": [
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Discus Throw F53",
+   "classi": [
+    "F53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F55",
+   "classi": [
+    "F54",
+    "F55"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F56",
+   "classi": [
+    "F56"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Long Jump T38",
+   "classi": [
+    "T36",
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F37",
+   "classi": [
+    "F37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F36",
+   "classi": [
+    "F36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T71",
+   "classi": [
+    "T71"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T71",
+   "classi": [
+    "T71"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 1,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "5000m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Club Throw F32",
+   "classi": [
+    "F31",
+    "F32"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "High Jump T63",
+   "classi": [
+    "T63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "High Jump T42",
+   "classi": [
+    "T42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F57",
+   "classi": [
+    "F56",
+    "F57"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Discus Throw F53",
+   "classi": [
+    "F51",
+    "F52",
+    "F53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Javelin Throw F46",
+   "classi": [
+    "F45",
+    "F46"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T71",
+   "classi": [
+    "T71"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T71",
+   "classi": [
+    "T71"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T33",
+   "classi": [
+    "T33"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 1,
+   "data": "2027-06-19",
+   "sessione": 2,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T61",
+   "classi": [
+    "T61"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F57",
+   "classi": [
+    "F57"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F55",
+   "classi": [
+    "F54",
+    "F55"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F12",
+   "classi": [
+    "F12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Long Jump T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Javelin Throw F13",
+   "classi": [
+    "F12",
+    "F13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Javelin Throw F34",
+   "classi": [
+    "F33",
+    "F34"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "1500m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "1500m T13",
+   "classi": [
+    "T12",
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 3,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "5000m T54",
+   "classi": [
+    "T53",
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Club Throw F32",
+   "classi": [
+    "F31",
+    "F32"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F55",
+   "classi": [
+    "F55"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F57",
+   "classi": [
+    "F56",
+    "F57"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F41",
+   "classi": [
+    "F41"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T34",
+   "classi": [
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T34",
+   "classi": [
+    "T33",
+    "T34"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 2,
+   "data": "2027-06-20",
+   "sessione": 4,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "5000m T54",
+   "classi": [
+    "T53",
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F44",
+   "classi": [
+    "F43",
+    "F44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F64",
+   "classi": [
+    "F62",
+    "F64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Club Throw F32",
+   "classi": [
+    "F31",
+    "F32"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Long Jump T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F53",
+   "classi": [
+    "F53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F40",
+   "classi": [
+    "F40"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T44",
+   "classi": [
+    "T43",
+    "T44"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T53",
+   "classi": [
+    "T53"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 5,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T13",
+   "classi": [
+    "T12",
+    "T13"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Javelin Throw F34",
+   "classi": [
+    "F33",
+    "F34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F20",
+   "classi": [
+    "F20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F46",
+   "classi": [
+    "F45",
+    "F46"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F37",
+   "classi": [
+    "F37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F52",
+   "classi": [
+    "F51",
+    "F52"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T63",
+   "classi": [
+    "T61",
+    "T63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T42",
+   "classi": [
+    "T42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T53",
+   "classi": [
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T34",
+   "classi": [
+    "T33",
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "800m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "800m T53",
+   "classi": [
+    "T51",
+    "T52",
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 3,
+   "data": "2027-06-21",
+   "sessione": 6,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "1500m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Discus Throw F56",
+   "classi": [
+    "F54",
+    "F55",
+    "F56"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F41",
+   "classi": [
+    "F41"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Long Jump T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F54",
+   "classi": [
+    "F53",
+    "F54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Javelin Throw F56",
+   "classi": [
+    "F55",
+    "F56"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T44",
+   "classi": [
+    "T43",
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T38",
+   "classi": [
+    "T35",
+    "T38"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "800m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 7,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T13",
+   "classi": [
+    "T12",
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Club Throw F32",
+   "classi": [
+    "F31",
+    "F32"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F34",
+   "classi": [
+    "F34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T63",
+   "classi": [
+    "T61",
+    "T63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T42",
+   "classi": [
+    "T42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F44",
+   "classi": [
+    "F42",
+    "F43",
+    "F44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F11",
+   "classi": [
+    "F11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F64",
+   "classi": [
+    "F61",
+    "F62",
+    "F63",
+    "F64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "200m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T52",
+   "classi": [
+    "T51",
+    "T52"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 4,
+   "data": "2027-06-22",
+   "sessione": 8,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "1500m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Javelin Throw F56",
+   "classi": [
+    "F55",
+    "F56"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F11",
+   "classi": [
+    "F11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F32",
+   "classi": [
+    "F32"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Javelin Throw F54",
+   "classi": [
+    "F52",
+    "F53",
+    "F54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F36",
+   "classi": [
+    "F36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Long Jump T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T34",
+   "classi": [
+    "T34"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T33",
+   "classi": [
+    "T33"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T38",
+   "classi": [
+    "T35",
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T54",
+   "classi": [
+    "T53",
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 9,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "1500m T54",
+   "classi": [
+    "T53",
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F57",
+   "classi": [
+    "F57"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F32",
+   "classi": [
+    "F32"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F38",
+   "classi": [
+    "F38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F46",
+   "classi": [
+    "F45",
+    "F46"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T63",
+   "classi": [
+    "T63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T42",
+   "classi": [
+    "T42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T44",
+   "classi": [
+    "T43",
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T34",
+   "classi": [
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T34",
+   "classi": [
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T52",
+   "classi": [
+    "T51",
+    "T52"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 5,
+   "data": "2027-06-23",
+   "sessione": 10,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "800m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Javelin Throw F34",
+   "classi": [
+    "F33",
+    "F34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Long Jump T38",
+   "classi": [
+    "T35",
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F20",
+   "classi": [
+    "F20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F38",
+   "classi": [
+    "F37",
+    "F38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F57",
+   "classi": [
+    "F55",
+    "F56",
+    "F57"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T53",
+   "classi": [
+    "T53"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 11,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T54",
+   "classi": [
+    "T53",
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Club Throw F51",
+   "classi": [
+    "F51"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T44",
+   "classi": [
+    "T43",
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F57",
+   "classi": [
+    "F57"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F46",
+   "classi": [
+    "F45",
+    "F46"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F32",
+   "classi": [
+    "F32"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T53",
+   "classi": [
+    "T51",
+    "T52",
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T53",
+   "classi": [
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T61",
+   "classi": [
+    "T61"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T38",
+   "classi": [
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "800m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 6,
+   "data": "2027-06-24",
+   "sessione": 12,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "1500m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F64",
+   "classi": [
+    "F61",
+    "F62",
+    "F63",
+    "F64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F41",
+   "classi": [
+    "F40",
+    "F41"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F44",
+   "classi": [
+    "F42",
+    "F43",
+    "F44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Long Jump T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Discus Throw F11",
+   "classi": [
+    "F11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 13,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "5000m T13",
+   "classi": [
+    "T12",
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F44",
+   "classi": [
+    "F43",
+    "F44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "High Jump T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F35",
+   "classi": [
+    "F35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F64",
+   "classi": [
+    "F62",
+    "F64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F33",
+   "classi": [
+    "F33"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T64",
+   "classi": [
+    "T62",
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T44",
+   "classi": [
+    "T43",
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "200m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T53",
+   "classi": [
+    "T51",
+    "T52",
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 7,
+   "data": "2027-06-25",
+   "sessione": 14,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "800m T53",
+   "classi": [
+    "T51",
+    "T52",
+    "T53"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F12",
+   "classi": [
+    "F11",
+    "F12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F55",
+   "classi": [
+    "F54",
+    "F55"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Shot Put F35",
+   "classi": [
+    "F35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Long Jump T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Javelin Throw F54",
+   "classi": [
+    "F52",
+    "F53",
+    "F54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Long Jump T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F34",
+   "classi": [
+    "F34"
+   ],
+   "round": "Qualifying",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T52",
+   "classi": [
+    "T52"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "200m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "400m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T72",
+   "classi": [
+    "T72"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "400m T38",
+   "classi": [
+    "T36",
+    "T38"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "800m T34",
+   "classi": [
+    "T33",
+    "T34"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 15,
+   "orario": "09:00–11:30",
+   "sesso": "X",
+   "evento": "Universal 4x100m Relay",
+   "classi": [
+    "T10",
+    "30",
+    "40",
+    "50",
+    "60"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Club Throw F51",
+   "classi": [
+    "F51"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Shot Put F40",
+   "classi": [
+    "F40"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "Long Jump T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F13",
+   "classi": [
+    "F12",
+    "F13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F57",
+   "classi": [
+    "F56",
+    "F57"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "High Jump T64",
+   "classi": [
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "High Jump T44",
+   "classi": [
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T52",
+   "classi": [
+    "T52"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T51",
+   "classi": [
+    "T51"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Round 1",
+   "serie": 4
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "800m T34",
+   "classi": [
+    "T33",
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "800m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Round 1",
+   "serie": 3
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "1500m T46",
+   "classi": [
+    "T45",
+    "T46"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 8,
+   "data": "2027-06-26",
+   "sessione": 16,
+   "orario": "17:30–21:00",
+   "sesso": "X",
+   "evento": "Universal 4x100m Relay",
+   "classi": [
+    "T10",
+    "30",
+    "40",
+    "50",
+    "60"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Discus Throw F55",
+   "classi": [
+    "F54",
+    "F55"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "Long Jump T20",
+   "classi": [
+    "T20"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F38",
+   "classi": [
+    "F38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "Shot Put F33",
+   "classi": [
+    "F33"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "100m T63",
+   "classi": [
+    "T63"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "100m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "200m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "200m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "F",
+   "evento": "200m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "S-Finals",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T44",
+   "classi": [
+    "T44"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "200m T64",
+   "classi": [
+    "T64"
+   ],
+   "round": "Round 1",
+   "serie": 2
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "800m T34",
+   "classi": [
+    "T33",
+    "T34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 17,
+   "orario": "09:00–11:30",
+   "sesso": "M",
+   "evento": "1500m T52",
+   "classi": [
+    "T51",
+    "T52"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F34",
+   "classi": [
+    "F34"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Discus Throw F37",
+   "classi": [
+    "F37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Long Jump T36",
+   "classi": [
+    "T36"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F63",
+   "classi": [
+    "F61",
+    "F63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Shot Put F42",
+   "classi": [
+    "F42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "Javelin Throw F41",
+   "classi": [
+    "F40",
+    "F41"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T63",
+   "classi": [
+    "T63"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "100m T42",
+   "classi": [
+    "T42"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "100m T35",
+   "classi": [
+    "T35"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T37",
+   "classi": [
+    "T37"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T47",
+   "classi": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T44",
+   "classi": [
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T12",
+   "classi": [
+    "T12"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T11",
+   "classi": [
+    "T11"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "200m T64",
+   "classi": [
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "200m T51",
+   "classi": [
+    "T51"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "200m T44",
+   "classi": [
+    "T44"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "200m T64",
+   "classi": [
+    "T64"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T62",
+   "classi": [
+    "T62"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "400m T43",
+   "classi": [
+    "T43"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T38",
+   "classi": [
+    "T36",
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "F",
+   "evento": "400m T13",
+   "classi": [
+    "T13"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "800m T54",
+   "classi": [
+    "T54"
+   ],
+   "round": "Final",
+   "serie": 0
+  },
+  {
+   "giorno": 9,
+   "data": "2027-06-27",
+   "sessione": 18,
+   "orario": "17:30–21:00",
+   "sesso": "M",
+   "evento": "1500m T38",
+   "classi": [
+    "T37",
+    "T38"
+   ],
+   "round": "Final",
+   "serie": 0
+  }
+ ]
+}

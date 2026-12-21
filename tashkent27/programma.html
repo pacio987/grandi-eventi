@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tashkent 2027 — Programma provvisorio degli azzurri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12253D;
+    --azzurro:#1D5FAE;
+    --azzurro-deep:#154A8A;
+    --azzurro-tint:#E7EEF7;
+    --gold:#B98A2E;
+    --gold-tint:#F6ECD8;
+    --track:#A73B2E;
+    --paper:#F3F3EF;
+    --paper-2:#FFFFFF;
+    --slate:#5B6B7A;
+    --line:#DCE1E4;
+    --font-display:'Oswald',"Arial Narrow",sans-serif;
+    --font-body:'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --font-mono:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--azzurro-deep);}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- Header ---------- */
+  header.hero{
+    background:var(--ink);
+    color:#EEF2F6;
+    padding:38px 0 26px;
+    border-bottom:3px solid var(--gold);
+  }
+  header.hero .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:.04em;
+    color:#9FB4CC;
+    margin:0 0 6px;
+  }
+  header.hero h1{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:clamp(30px,5vw,46px);
+    line-height:1.05;
+    margin:0 0 10px;
+    letter-spacing:.2px;
+  }
+  header.hero p.sub{
+    max-width:640px;
+    color:#C4D1DF;
+    margin:0 0 26px;
+    font-size:15.5px;
+  }
+  .stat-strip{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0;
+    border-top:1px solid #2C425C;
+  }
+  .stat{
+    flex:1 1 150px;
+    padding:16px 20px 4px 0;
+    border-right:1px solid #2C425C;
+  }
+  .stat:last-child{border-right:none;}
+  .stat .num{
+    font-family:var(--font-display);
+    font-size:32px;
+    font-weight:600;
+    color:#fff;
+    font-variant-numeric:tabular-nums;
+  }
+  .stat .lbl{
+    font-size:12.5px;
+    color:#9FB4CC;
+    margin-top:2px;
+  }
+
+  /* ---------- Hero insight: qualification zone ---------- */
+  section.qualzone{
+    background:var(--gold-tint);
+    border-bottom:1px solid #E3D2A6;
+  }
+  section.qualzone .inner{padding:20px 0 22px;}
+  section.qualzone h2{
+    font-family:var(--font-display);
+    font-size:19px;
+    font-weight:600;
+    margin:0 0 4px;
+    color:#6B4E17;
+  }
+  section.qualzone p.hint{
+    margin:0 0 14px;
+    font-size:13.5px;
+    color:#7A6535;
+  }
+  .qual-scroll{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    padding-bottom:4px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .qual-chip{
+    flex:0 0 auto;
+    background:var(--paper-2);
+    border:1px solid #E3D2A6;
+    border-left:4px solid var(--gold);
+    padding:9px 14px;
+    min-width:190px;
+    font-size:13px;
+  }
+  .qual-chip .who{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:14.5px;
+    color:var(--ink);
+  }
+  .qual-chip .what{color:var(--slate);margin-top:1px;}
+  .qual-chip .mark{
+    font-family:var(--font-mono);
+    font-weight:600;
+    margin-top:5px;
+    color:#6B4E17;
+  }
+  .qual-chip .rk{font-family:var(--font-mono);color:var(--slate);}
+
+  /* ---------- Filter bar ---------- */
+  .filterbar{
+    position:sticky;top:0;z-index:5;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    padding:12px 0;
+  }
+  .filterbar .row{
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  }
+  .filterbar input[type=text]{
+    font-family:var(--font-body);
+    padding:8px 12px;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    border-radius:2px;
+    font-size:14px;
+    min-width:190px;
+    flex:1 1 190px;
+  }
+  .filterbar select{
+    font-family:var(--font-body);
+    padding:8px 10px;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    border-radius:2px;
+    font-size:14px;
+  }
+  .filterbar input:focus,.filterbar select:focus,.toggle:focus-within{
+    outline:2px solid var(--azzurro);outline-offset:1px;
+  }
+  .toggle{
+    display:flex;align-items:center;gap:6px;
+    font-size:13.5px;color:var(--ink);
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    padding:7px 12px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+  }
+  .toggle input{accent-color:var(--azzurro);}
+  .count-line{
+    font-size:12.5px;color:var(--slate);margin-top:8px;
+  }
+
+  /* ---------- Athlete list ---------- */
+  main{padding:26px 0 60px;}
+  .athlete{
+    padding:20px 0;
+    border-top:2px solid var(--line);
+    position:relative;
+  }
+  .athlete::before{
+    content:"";
+    position:absolute;top:-2px;left:0;right:0;height:2px;
+    background:repeating-linear-gradient(90deg,var(--track) 0 22px,transparent 22px 30px);
+    opacity:.35;
+  }
+  .athlete:first-child{border-top:none;}
+  .athlete:first-child::before{display:none;}
+  .athlete-head{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:10px;
+  }
+  .athlete-head .name{
+    font-family:var(--font-display);
+    font-size:22px;font-weight:600;
+    color:var(--ink);
+  }
+  .athlete-head .name .nome{font-weight:400;color:var(--slate);}
+  .meta-chip{
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    color:var(--azzurro-deep);
+    background:var(--azzurro-tint);
+    padding:2px 7px;
+    border-radius:2px;
+    letter-spacing:.02em;
+  }
+  .meta-chip.giov{color:#6B4E17;background:var(--gold-tint);}
+
+  .event-row{
+    display:grid;
+    grid-template-columns:1.3fr 1.5fr 1.5fr auto;
+    gap:14px;
+    align-items:center;
+    padding:9px 0;
+    border-top:1px solid #EAEDEE;
+  }
+  .event-row:first-of-type{border-top:none;}
+  .ev-name{display:flex;flex-direction:column;gap:3px;}
+  .ev-name .gara{font-weight:600;font-size:14.5px;}
+  .ev-name .badges{display:flex;gap:5px;flex-wrap:wrap;}
+  .badge-cls{
+    font-family:var(--font-mono);font-size:11px;color:var(--slate);
+    border:1px solid var(--line);padding:1px 6px;border-radius:2px;
+  }
+  .badge-la28{
+    font-family:var(--font-mono);font-size:11px;color:#fff;
+    background:var(--azzurro);padding:1px 6px;border-radius:2px;
+  }
+  .badge-warn{
+    font-family:var(--font-mono);font-size:11px;color:#8A6317;
+    background:var(--gold-tint);border:1px solid #E3D2A6;padding:1px 6px;border-radius:2px;
+    cursor:help;
+  }
+
+  .metric{display:flex;flex-direction:column;gap:4px;}
+  .metric .capt{font-size:11px;color:var(--slate);}
+  .metric .markline{
+    font-family:var(--font-mono);font-size:13.5px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;
+  }
+  .metric .markline .mk{font-weight:600;color:var(--ink);}
+  .metric .markline .rk{color:var(--slate);font-size:12px;}
+  .metric .markline .rk.top8{color:#8A6317;font-weight:600;}
+  .gauge{
+    position:relative;height:6px;background:#E7E9EA;border-radius:3px;overflow:hidden;
+  }
+  .gauge .fill{
+    position:absolute;left:0;top:0;bottom:0;
+    background:var(--azzurro);border-radius:3px;
+  }
+  .gauge.top8 .fill{background:var(--gold);}
+  .metric .refs{font-size:10.5px;color:#8C99A4;font-family:var(--font-mono);}
+  .metric .none{font-size:12.5px;color:#9AA6AE;font-style:italic;}
+  .metric .mk.updated{color:#1B7A3D;}
+  .metric .tocheck{font-size:11px;color:#1B7A3D;font-style:italic;}
+  .metric .margin{font-size:11px;color:var(--slate);margin-top:1px;}
+  .metric .margin b{color:var(--azzurro-deep);font-family:var(--font-mono);font-weight:600;}
+
+  .links a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;
+    border:1px solid var(--line);border-radius:2px;
+    color:var(--azzurro-deep);text-decoration:none;font-size:13px;
+    margin-left:4px;
+  }
+  .links a:hover{background:var(--azzurro-tint);}
+
+  .empty-state{
+    padding:60px 20px;text-align:center;color:var(--slate);
+    font-size:15px;
+  }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:22px 0 40px;
+    font-size:12.5px;color:var(--slate);
+  }
+  footer .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:14px;}
+  footer .legend span{display:inline-flex;align-items:center;gap:6px;}
+  footer .dot{width:9px;height:9px;border-radius:2px;display:inline-block;}
+  footer .dot.gold{background:var(--gold);}
+  footer .dot.blue{background:var(--azzurro);}
+
+  @media (max-width:720px){
+    .event-row{grid-template-columns:1fr;gap:8px;}
+    .links{display:flex;gap:6px;}
+    .stat{flex:1 1 45%;}
+  }
+
+  /* ---------- aggiunte: stagioni, stato dati, collegamenti alla gara ---------- */
+  .event-row{grid-template-columns:minmax(0,1.15fr) minmax(0,1.5fr) minmax(0,1.5fr) minmax(0,.85fr) 96px;}
+  .links{text-align:right;}
+  .seasons{display:flex;flex-direction:column;gap:3px;font-family:var(--font-mono);font-size:11.5px;}
+  .seasons .capt{font-family:var(--font-body);font-size:11px;color:var(--slate);}
+  .seasons .s{display:flex;gap:6px;align-items:baseline;}
+  .seasons .s .y{color:#8C99A4;min-width:34px;}
+  .seasons .s .v{color:var(--ink);}
+  .seasons .s .v.vuoto{color:#B5BEC4;}
+  .seasons .s.corrente .y{color:var(--azzurro-deep);font-weight:600;}
+  .metric a.mk{text-decoration:none;border-bottom:1px dotted #9FB4CC;}
+  .metric a.mk:hover{background:var(--azzurro-tint);}
+  .metric .dove{font-size:10.5px;color:#8C99A4;}
+  .metric .storico{font-size:10.5px;color:#8A6317;}
+  .mesline{font-family:var(--font-mono);font-size:11px;color:var(--slate);margin-top:2px;}
+  .mesline b{color:var(--ink);} .mesline b.ok{color:#8A6317;}
+  .badge-chk{font-family:var(--font-mono);font-size:11px;color:#A73B2E;background:#F7E4E1;border:1px solid #E9C3BD;padding:1px 6px;border-radius:2px;cursor:help;}
+  .stato{font-family:var(--font-mono);font-size:12px;color:#9FB4CC;margin:-14px 0 18px;}
+  .stato.riserva{color:#F0C36A;}
+  .eventi-info{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 22px;font-size:13px;color:#C4D1DF;}
+  .eventi-info a{color:#BFD7F2;}
+  .eventi-info b{color:#fff;font-weight:600;}
+  @media (max-width:900px){ .event-row{grid-template-columns:1fr 1fr;} .ev-name{grid-column:1/-1;} }
+  @media (max-width:560px){ .event-row{grid-template-columns:1fr;} }
+
+  /* ---------- programma ---------- */
+  .tabs{display:flex;gap:0;border:1px solid var(--line);border-radius:2px;overflow:hidden;}
+  .tabs button{font-family:var(--font-body);font-size:14px;padding:8px 14px;border:0;background:var(--paper-2);color:var(--ink);cursor:pointer;}
+  .tabs button+button{border-left:1px solid var(--line);}
+  .tabs button.on{background:var(--ink);color:#fff;}
+  .prog{display:flex;flex-direction:column;gap:6px;}
+  .turno{display:grid;grid-template-columns:150px 150px minmax(0,1fr);gap:10px;align-items:baseline;font-size:14px;}
+  .turno .r{font-weight:600;}
+  .turno .r small{font-weight:400;color:var(--slate);font-family:var(--font-mono);font-size:11.5px;margin-left:4px;}
+  .turno .g{font-family:var(--font-mono);font-size:13px;}
+  .turno .o{font-family:var(--font-mono);font-size:12.5px;color:var(--slate);}
+  .sess{display:inline-block;font-family:var(--font-mono);font-size:11px;padding:1px 6px;border-radius:2px;margin-right:6px;}
+  .sess.mat{background:var(--gold-tint);color:#6B4E17;}
+  .sess.ser{background:var(--azzurro-tint);color:var(--azzurro-deep);}
+  .noprog{font-size:13px;color:#9AA6AE;font-style:italic;}
+  .giorno{padding:18px 0 6px;border-top:2px solid var(--line);}
+  .giorno h2{font-family:var(--font-display);font-weight:600;font-size:21px;margin:0 0 8px;}
+  .giorno h3{font-family:var(--font-mono);font-weight:500;font-size:12.5px;color:var(--slate);margin:12px 0 6px;letter-spacing:.03em;}
+  .gara-g{display:grid;grid-template-columns:minmax(0,1.1fr) 150px minmax(0,1.6fr);gap:10px;padding:7px 0;border-top:1px solid #EAEDEE;font-size:14px;align-items:baseline;}
+  .gara-g .ev{font-weight:600;}
+  .gara-g .ev small{font-weight:400;color:var(--slate);font-family:var(--font-mono);font-size:11px;margin-left:6px;}
+  .gara-g .chi{color:var(--ink);}
+  .gara-g .chi span{white-space:nowrap;}
+  .mesinfo{font-family:var(--font-mono);font-size:11px;color:var(--slate);}
+  .mesinfo.ok{color:#8A6317;font-weight:600;}
+  .gara-g .chi .nomin{color:#9AA6AE;}
+  .event-row.prog-row{grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);}
+  @media (max-width:720px){
+    .mesinfo{font-family:var(--font-mono);font-size:11px;color:var(--slate);}
+  .mesinfo.ok{color:#8A6317;font-weight:600;}
+  .gara-g .chi .nomin{color:#9AA6AE;}
+  .event-row.prog-row{grid-template-columns:1fr;gap:6px;}
+    .turno{grid-template-columns:auto 1fr;gap:2px 10px;}
+    .turno .r{white-space:nowrap;} .turno .o{grid-column:1/-1;}
+    .prog{gap:10px;}
+    .gara-g{grid-template-columns:1fr;gap:2px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><a href="./" style="color:#9FB4CC;text-decoration:none;">← MONITORAGGIO TASHKENT 2027</a> · SQUADRA ITALIANA — ATLETICA LEGGERA PARALIMPICA</p>
+    <h1>Tashkent 2027 — Programma provvisorio</h1>
+    <p class="sub">Per ogni atleta monitorato e ogni sua specialità: giorno, sessione (mattina o sera) e turno di gara secondo il programma provvisorio WPA. Gli orari delle singole gare non sono ancora definiti: è indicata solo la fascia della sessione.</p>
+    <p class="stato" id="stato">Caricamento dei dati…</p>
+    <div class="stat-strip" id="statStrip"></div>
+  </div>
+</header>
+
+<div class="filterbar">
+  <div class="wrap">
+    <div class="row">
+      <div class="tabs" role="tablist"><button id="tAtleti" class="on" type="button">Per atleta</button><button id="tGiorni" type="button">Per giorno</button></div>
+      <input type="text" id="fSearch" placeholder="Cerca atleta…">
+      <select id="fSex">
+        <option value="all">Tutti</option>
+        <option value="F">Donne</option>
+        <option value="M">Uomini</option>
+      </select>
+      <label class="toggle"><input type="checkbox" id="fMinimo" checked> Solo chi ha il minimo</label>
+    </div>
+    <div class="count-line" id="countLine"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="lista"></div>
+  <div class="empty-state" id="emptyState" style="display:none;">Nessun atleta corrisponde ai filtri selezionati.</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="legend">
+      <span><span class="sess mat">mattina</span> sessione 09:00–11:30</span>
+      <span><span class="sess ser">sera</span> sessione 17:30–21:00</span>
+      <span>Batterie, semifinali, qualificazione e finale come nel programma WPA; tra parentesi il numero di serie previste.</span>
+      <span>✓ MES = minimo di partecipazione già ottenuto con il miglior risultato valido nella finestra di qualificazione (01/01/2026 – 16/05/2027). Con «Solo chi ha il minimo» tolto compaiono tutti i monitorati; nella vista per giorno chi non ha ancora il minimo è in grigio.</span>
+    </div>
+    <p>Programma provvisorio dei Campionati del Mondo WPA di Tashkent (19–27 giugno 2027) del 17/12/2026: le gare, le sessioni e il numero di serie possono cambiare. Gli atleti e le specialità sono quelli del monitoraggio Tashkent dell'archivio; un atleta compare nelle gare della sua classe o delle classi accorpate con la sua. Le specialità monitorate che a Tashkent non si disputano per la classe dell'atleta non sono mostrate.</p>
+  </div>
+</footer>
+
+<script>window.CONFIG_MONITORAGGIO = { evento: 'TAS27', stagioni: [2025, 2026, 2027], mostraMes: true,
+  // atleti monitorati da non mostrare nel programma (A0224 Pirola Gabriele, A0225 Pirosu Niccolò)
+  esclusiProgramma: ['A0224', 'A0225'] };</script>
+<script src="js/calcolo.js"></script>
+<script src="js/programma.js"></script>
+</body>
+</html>
